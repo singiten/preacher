@@ -30,3 +30,12 @@ export function getWeeklyVerse(date = new Date()) {
   const idx = getWeekOfYear(date) % psalms.length;
   return psalms[idx];
 }
+
+export function getAllVerses() {
+  return verses;
+}
+
+export function getVersesByCategory(category) {
+  if (!category || category === "all") return verses;
+  return verses.filter((v) => v.category === category);
+}

@@ -2,7 +2,7 @@
   {
     "id": "lord-1",
     "category": "lord",
-    "titleAm": "ጌታ በመናገር ስጦታ",
+    "titleAm": "በማይነገር ስጦታ",
     "titleEn": "Geta Bemenager Sotota",
     "artistAm": "የጌታ መዝሙር",
     "artistEn": "Mezmur for our Lord",
@@ -12,7 +12,7 @@
   {
     "id": "lord-2",
     "category": "lord",
-    "titleAm": "ጌታ አልሉያ",
+    "titleAm": "ሀሌ ሉያ በሰማያት ላለው",
     "titleEn": "Geta Haleluya",
     "artistAm": "የጌታ መዝሙር",
     "artistEn": "Mezmur for our Lord",
@@ -22,7 +22,7 @@
   {
     "id": "lord-3",
     "category": "lord",
-    "titleAm": "መድኃኒቴ የለም የሚሳነው",
+    "titleAm": "መድኃኔዓለም የለም የሚሳነው",
     "titleEn": "Medhaniyale Yelem Yemisanew",
     "artistAm": "የጌታ መዝሙር",
     "artistEn": "Mezmur for our Lord",
@@ -32,7 +32,7 @@
   {
     "id": "lord-4",
     "category": "lord",
-    "titleAm": "የተበበ ሰው መጡ",
+    "titleAm": "የጥበብ ሰዎች መጡ",
     "titleEn": "YeteBeb Sewoch Metu",
     "artistAm": "የጌታ መዝሙር",
     "artistEn": "Mezmur for our Lord",
@@ -53,7 +53,7 @@
   {
     "id": "mary-1",
     "category": "mary",
-    "titleAm": "ማርያም ሚልክተ ነሽ",
+    "titleAm": "ምልክቴ ነሽ",
     "titleEn": "Maryam Milkite Nesh",
     "artistAm": "የእመቤታችን መዝሙር",
     "artistEn": "Mezmur for St. Mary",
@@ -63,7 +63,7 @@
   {
     "id": "mary-2",
     "category": "mary",
-    "titleAm": "ማርያም አየዋት በዓይኔ አሻግሬ",
+    "titleAm": "አየዋት በዓይኔ አሻግሬ",
     "titleEn": "Maryam Ayewat Be Ayne Ashagre",
     "artistAm": "የእመቤታችን መዝሙር",
     "artistEn": "Mezmur for St. Mary",
@@ -73,7 +73,7 @@
   {
     "id": "mary-3",
     "category": "mary",
-    "titleAm": "ማርያም ቻሪቱ አማላጅቱ ሆይ",
+    "titleAm": "ቻሪቱ አማላጅቱ ሆይ",
     "titleEn": "Maryam Charitu Amalajitu Hoy",
     "artistAm": "የእመቤታችን መዝሙር",
     "artistEn": "Mezmur for St. Mary",
@@ -83,7 +83,7 @@
   {
     "id": "mary-4",
     "category": "mary",
-    "titleAm": "ማርያም የውዲስዋ",
+    "titleAm": "ይዌድስዋ",
     "titleEn": "Maryam Ywediswa",
     "artistAm": "የእመቤታችን መዝሙር",
     "artistEn": "Mezmur for St. Mary",
@@ -94,7 +94,7 @@
   {
     "id": "gebriel-1",
     "category": "gebriel",
-    "titleAm": "ገብርኤል ኃያል ነህ አንተ ኃያል",
+    "titleAm": "ኃያል ነህ አንተ ኃያል",
     "titleEn": "Gebriel Hayal Neh Ante Hayal",
     "artistAm": "የቅዱስ ገብርኤል መዝሙር",
     "artistEn": "Mezmur for St. Gabriel",
@@ -114,7 +114,7 @@
   {
     "id": "gebriel-3",
     "category": "gebriel",
-    "titleAm": "አብሲራ ገብርኤል",
+    "titleAm": "አብስራ ገብርኤል",
     "titleEn": "Absira Gebriel",
     "artistAm": "የቅዱስ ገብርኤል መዝሙር",
     "artistEn": "Mezmur for St. Gabriel",
@@ -134,7 +134,7 @@
   {
     "id": "gebriel-5",
     "category": "gebriel",
-    "titleAm": "ከምንደው እሳት",
+    "titleAm": "ከሚነደው እሳት",
     "titleEn": "Keminedew Esat",
     "artistAm": "የቅዱስ ገብርኤል መዝሙር",
     "artistEn": "Mezmur for St. Gabriel",
@@ -144,7 +144,7 @@
   {
     "id": "gebriel-6",
     "category": "gebriel",
-    "titleAm": "ንቁም በበህላዌው",
+    "titleAm": "ንቁም በበህላዌነ ",
     "titleEn": "Niqum Bebehlawene",
     "artistAm": "የቅዱስ ገብርኤል መዝሙር",
     "artistEn": "Mezmur for St. Gabriel",
@@ -155,7 +155,7 @@
   {
     "id": "michael-1",
     "category": "michael",
-    "titleAm": "ሚካኤል ይለይበኛል",
+    "titleAm": "ሚካኤል ይለይብኛል",
     "titleEn": "Michael Yileybgnal",
     "artistAm": "የቅዱስ ሚካኤል መዝሙር",
     "artistEn": "Mezmur for St. Michael",
@@ -165,7 +165,7 @@
   {
     "id": "michael-2",
     "category": "michael",
-    "titleAm": "ልጁ ነግኝ",
+    "titleAm": "ልጁ ነኝ",
     "titleEn": "Liju Negn",
     "artistAm": "የቅዱስ ሚካኤል መዝሙር",
     "artistEn": "Mezmur for St. Michael",

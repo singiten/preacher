@@ -114,7 +114,7 @@ export default function HomePage() {
         }
         @keyframes pulseGlow {
           0%, 100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.35); }
-          50% { box-shadow: 0 0 0 12px rgba(255, 215, 0, 0); }
+          50% { box-shadow: 0 0 0 14px rgba(255, 215, 0, 0); }
         }
         .hero-avatar-left {
           animation: fadeSlideLeft 0.9s ease-out both, floatSlow 4.5s ease-in-out 0.9s infinite;
@@ -127,12 +127,11 @@ export default function HomePage() {
         }
         @media (max-width: 640px) {
           .hero-media-strip {
-            flex-direction: column !important;
-            gap: 14px !important;
+            gap: 20px !important;
           }
           .hero-avatar {
-            width: 100px !important;
-            height: 100px !important;
+            width: 132px !important;
+            height: 132px !important;
           }
           .hero-title {
             font-size: 20px !important;
@@ -149,42 +148,37 @@ export default function HomePage() {
           background: "linear-gradient(135deg, #6b3fa0 0%, #4e2d78 100%)",
           color: "#fff",
           borderRadius: 18,
-          padding: "24px 18px",
+          padding: "26px 18px",
           boxShadow: "0 8px 24px rgba(107, 63, 160, 0.25)",
           position: "relative",
           overflow: "hidden",
         }}
       >
-        {/* Media Strip: Bruk (Right) | St. Gabriel (Left) centered on mobile */}
+        {/* Media Strip: St. Gabriel (Left) | Bruk (Right) — no names below */}
         <div
           className="hero-media-strip"
           style={{
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            gap: 24,
-            marginBottom: 16,
+            gap: 28,
+            marginBottom: 18,
           }}
         >
-          {/* St. Gabriel Image - Left (face never cut) */}
+          {/* St. Gabriel Image - Left */}
           <div
             className="hero-avatar-left"
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              gap: 6,
-            }}
+            style={{ display: "flex", alignItems: "center", justifyContent: "center" }}
           >
             <div
               className="hero-avatar-ring hero-avatar"
               style={{
-                width: 120,
-                height: 120,
+                width: 156,
+                height: 156,
                 borderRadius: "50%",
-                padding: 3,
+                padding: 4,
                 background: "linear-gradient(135deg, #ffd86b, #ffffff, #c59bff)",
-                boxShadow: "0 8px 24px rgba(0,0,0,0.28)",
+                boxShadow: "0 10px 28px rgba(0,0,0,0.32)",
                 flexShrink: 0,
               }}
             >
@@ -207,43 +201,28 @@ export default function HomePage() {
                     width: "100%",
                     height: "100%",
                     objectFit: "cover",
-                    objectPosition: "top center",
+                    objectPosition: "center 18%",
                     display: "block",
                   }}
                 />
               </div>
             </div>
-            <span
-              style={{
-                fontSize: 12,
-                fontWeight: 700,
-                opacity: 0.95,
-                textShadow: "0 1px 4px rgba(0,0,0,0.4)",
-              }}
-            >
-              {isAm ? "ቅዱስ ገብርኤል" : "St. Gabriel"}
-            </span>
           </div>
 
           {/* Bruk Image - Right */}
           <div
             className="hero-avatar-right"
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              gap: 6,
-            }}
+            style={{ display: "flex", alignItems: "center", justifyContent: "center" }}
           >
             <div
               className="hero-avatar"
               style={{
-                width: 120,
-                height: 120,
+                width: 156,
+                height: 156,
                 borderRadius: "50%",
-                padding: 3,
+                padding: 4,
                 background: "linear-gradient(135deg, #ffffff, #ffd86b)",
-                boxShadow: "0 8px 24px rgba(0,0,0,0.28)",
+                boxShadow: "0 10px 28px rgba(0,0,0,0.32)",
                 flexShrink: 0,
               }}
             >
@@ -263,22 +242,12 @@ export default function HomePage() {
                     width: "100%",
                     height: "100%",
                     objectFit: "cover",
-                    objectPosition: "center top",
+                    objectPosition: "center 20%",
                     display: "block",
                   }}
                 />
               </div>
             </div>
-            <span
-              style={{
-                fontSize: 12,
-                fontWeight: 700,
-                opacity: 0.95,
-                textShadow: "0 1px 4px rgba(0,0,0,0.4)",
-              }}
-            >
-              {isAm ? "ብሩክ" : "Bruk"}
-            </span>
           </div>
         </div>
 

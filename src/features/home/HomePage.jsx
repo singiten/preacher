@@ -95,15 +95,14 @@ export default function HomePage() {
 
   return (
     <section style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-      {/* Inject keyframe animations */}
       <style>{`
         @keyframes floatSlow {
           0%, 100% { transform: translateY(0px); }
-          50% { transform: translateY(-10px); }
+          50% { transform: translateY(-8px); }
         }
         @keyframes floatReverse {
-          0%, 100% { transform: translateY(-6px); }
-          50% { transform: translateY(6px); }
+          0%, 100% { transform: translateY(-5px); }
+          50% { transform: translateY(5px); }
         }
         @keyframes fadeSlideLeft {
           from { opacity: 0; transform: translateX(-24px) scale(0.96); }
@@ -128,14 +127,18 @@ export default function HomePage() {
         }
         @media (max-width: 640px) {
           .hero-media-strip {
-            flex-direction: row !important;
-            justify-content: center !important;
-            gap: 20px !important;
-            margin-bottom: 14px !important;
+            flex-direction: column !important;
+            gap: 14px !important;
           }
           .hero-avatar {
-            width: 96px !important;
-            height: 96px !important;
+            width: 100px !important;
+            height: 100px !important;
+          }
+          .hero-title {
+            font-size: 20px !important;
+          }
+          .hero-subtitle {
+            font-size: 14px !important;
           }
         }
       `}</style>
@@ -146,24 +149,24 @@ export default function HomePage() {
           background: "linear-gradient(135deg, #6b3fa0 0%, #4e2d78 100%)",
           color: "#fff",
           borderRadius: 18,
-          padding: "28px 24px",
+          padding: "24px 18px",
           boxShadow: "0 8px 24px rgba(107, 63, 160, 0.25)",
           position: "relative",
           overflow: "hidden",
         }}
       >
-        {/* Media Strip: St. Gabriel (Left) | Center Text | Bruk (Right) */}
+        {/* Media Strip: Bruk (Right) | St. Gabriel (Left) centered on mobile */}
         <div
           className="hero-media-strip"
           style={{
             display: "flex",
             alignItems: "center",
-            justifyContent: "space-between",
-            gap: 18,
-            marginBottom: 18,
+            justifyContent: "center",
+            gap: 24,
+            marginBottom: 16,
           }}
         >
-          {/* St. Gabriel Image - Left */}
+          {/* St. Gabriel Image - Left (face never cut) */}
           <div
             className="hero-avatar-left"
             style={{
@@ -176,26 +179,39 @@ export default function HomePage() {
             <div
               className="hero-avatar-ring hero-avatar"
               style={{
-                width: 128,
-                height: 128,
+                width: 120,
+                height: 120,
                 borderRadius: "50%",
-                padding: 4,
+                padding: 3,
                 background: "linear-gradient(135deg, #ffd86b, #ffffff, #c59bff)",
                 boxShadow: "0 8px 24px rgba(0,0,0,0.28)",
                 flexShrink: 0,
               }}
             >
-              <img
-                src={GABRIEL_IMAGE}
-                alt={isAm ? "ቅዱስ ገብርኤል" : "St. Gabriel"}
+              <div
                 style={{
                   width: "100%",
                   height: "100%",
                   borderRadius: "50%",
-                  objectFit: "cover",
-                  display: "block",
+                  background: "#2a1545",
+                  overflow: "hidden",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
                 }}
-              />
+              >
+                <img
+                  src={GABRIEL_IMAGE}
+                  alt={isAm ? "ቅዱስ ገብርኤል" : "St. Gabriel"}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    objectPosition: "top center",
+                    display: "block",
+                  }}
+                />
+              </div>
             </div>
             <span
               style={{
@@ -207,21 +223,6 @@ export default function HomePage() {
             >
               {isAm ? "ቅዱስ ገብርኤል" : "St. Gabriel"}
             </span>
-          </div>
-
-          {/* Center Date / Greeting (visible on mobile or between on wide) */}
-          <div style={{ flex: 1, textAlign: "center", minWidth: 0 }}>
-            <div style={{ fontSize: 14, opacity: 0.9, marginBottom: 4 }}>
-              {weekdayName}፣ {monthName} {todayEth.day}፣ {todayEth.year} {isAm ? "ዓ.ም." : "E.C."}
-            </div>
-            <h1 style={{ margin: "0 0 6px", fontSize: "clamp(20px, 4vw, 26px)", lineHeight: 1.25 }}>
-              {isAm ? "እንኳን ደህና መጡ፣ ብሩክ" : "Welcome, Bruk"}
-            </h1>
-            <p style={{ margin: "0 auto", fontSize: 14, opacity: 0.95, lineHeight: 1.5, maxWidth: 320 }}>
-              {isAm
-                ? "ይህ ድረ-ገጽ ለእርስዎ የተዘጋጀ የቅዱስ ገብርኤል መንፈሳዊ ስጦታ ነው።"
-                : "A spiritual gift of St. Gabriel prepared just for you."}
-            </p>
           </div>
 
           {/* Bruk Image - Right */}
@@ -237,26 +238,36 @@ export default function HomePage() {
             <div
               className="hero-avatar"
               style={{
-                width: 128,
-                height: 128,
+                width: 120,
+                height: 120,
                 borderRadius: "50%",
-                padding: 4,
+                padding: 3,
                 background: "linear-gradient(135deg, #ffffff, #ffd86b)",
                 boxShadow: "0 8px 24px rgba(0,0,0,0.28)",
                 flexShrink: 0,
               }}
             >
-              <img
-                src={BRUK_IMAGE}
-                alt="Bruk"
+              <div
                 style={{
                   width: "100%",
                   height: "100%",
                   borderRadius: "50%",
-                  objectFit: "cover",
-                  display: "block",
+                  background: "#2a1545",
+                  overflow: "hidden",
                 }}
-              />
+              >
+                <img
+                  src={BRUK_IMAGE}
+                  alt="Bruk"
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    objectPosition: "center top",
+                    display: "block",
+                  }}
+                />
+              </div>
             </div>
             <span
               style={{
@@ -271,14 +282,23 @@ export default function HomePage() {
           </div>
         </div>
 
+        {/* Center Date / Greeting */}
+        <div style={{ textAlign: "center", marginBottom: 14 }}>
+          <div style={{ fontSize: 13, opacity: 0.9, marginBottom: 4 }}>
+            {weekdayName}፣ {monthName} {todayEth.day}፣ {todayEth.year} {isAm ? "ዓ.ም." : "E.C."}
+          </div>
+          <h1 className="hero-title" style={{ margin: "0 0 6px", fontSize: 24, lineHeight: 1.3 }}>
+            {isAm ? "እንኳን ደህና መጡ፣ ብሩክ" : "Welcome, Bruk"}
+          </h1>
+          <p className="hero-subtitle" style={{ margin: "0 auto", fontSize: 15, opacity: 0.95, lineHeight: 1.5, maxWidth: 420 }}>
+            {isAm
+              ? "ይህ ድረ-ገጽ ለእርስዎ የተዘጋጀ የቅዱስ ገብርኤል መንፈሳዊ ስጦታ ነው።"
+              : "A spiritual gift of St. Gabriel prepared just for you."}
+          </p>
+        </div>
+
         {/* Gabriel countdown pill */}
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            marginBottom: 16,
-          }}
-        >
+        <div style={{ display: "flex", justifyContent: "center", marginBottom: 16 }}>
           <div
             style={{
               display: "inline-flex",
@@ -287,8 +307,9 @@ export default function HomePage() {
               background: "rgba(255,255,255,0.16)",
               padding: "8px 14px",
               borderRadius: 999,
-              fontSize: 14,
+              fontSize: 13,
               fontWeight: 700,
+              textAlign: "center",
             }}
           >
             <span>👼</span>
@@ -358,7 +379,7 @@ export default function HomePage() {
         >
           {isAm ? "የዛሬ ቃል" : "Verse of the Day"}
         </div>
-        <p style={{ margin: "0 0 8px", fontSize: 19, lineHeight: 1.7, fontWeight: 500 }}>
+        <p style={{ margin: "0 0 8px", fontSize: 18, lineHeight: 1.7, fontWeight: 500 }}>
           “{isAm ? dailyVerse.textAm : dailyVerse.textEn}”
         </p>
         <div style={{ color: "var(--muted)", fontWeight: 700, fontSize: 14 }}>
@@ -375,7 +396,7 @@ export default function HomePage() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fill, minmax(160px, 1fr))",
             gap: 12,
           }}
         >
@@ -387,17 +408,17 @@ export default function HomePage() {
                 background: "var(--surface)",
                 border: "1px solid var(--border)",
                 borderRadius: "var(--radius)",
-                padding: 16,
+                padding: 14,
                 display: "flex",
                 flexDirection: "column",
                 gap: 6,
               }}
             >
-              <div style={{ fontSize: 26 }}>{card.icon}</div>
-              <div style={{ fontWeight: 700, fontSize: 16, color: "var(--primary-dark)" }}>
+              <div style={{ fontSize: 24 }}>{card.icon}</div>
+              <div style={{ fontWeight: 700, fontSize: 15, color: "var(--primary-dark)" }}>
                 {isAm ? card.titleAm : card.titleEn}
               </div>
-              <div style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.5 }}>
+              <div style={{ fontSize: 12, color: "var(--muted)", lineHeight: 1.5 }}>
                 {isAm ? card.descAm : card.descEn}
               </div>
             </Link>

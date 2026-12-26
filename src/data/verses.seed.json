@@ -1,5 +1,61 @@
 [
   {
+    "id": "psalm-22-1",
+    "refAm": "መዝሙር 22:1",
+    "refEn": "Psalm 22:1",
+    "textAm": "እግዚአብሔር እረኛዬ ነው፤ የሚያሳጣኝም የለም።",
+    "textEn": "The Lord is my shepherd, I lack nothing.",
+    "category": "psalm"
+  },
+  {
+    "id": "psalm-24-2",
+    "refAm": "መዝሙር 24:2",
+    "refEn": "Psalm 24:2",
+    "textAm": "አምላኬ ፥ አንተን ታመንሁ ፤ አልፈር ፥ ጠላቶቼ በእኔ አይዘቁብኝ።",
+    "textEn": "My God, in you I trust; do not let me be put to shame; do not let my enemies exult over me.",
+    "category": "psalm"
+  },
+  {
+    "id": "psalm-26-1",
+    "refAm": "መዝሙር 26:1",
+    "refEn": "Psalm 26:1",
+    "textAm": "እግዚአብሔር ብርሃኔና መድኃኔ ነው ፤ የሚያስፈራኝ ማን ነው? እግዚአብሔር የሕይወቴ መታመኛዋ ነው ፤ የሚያስደነግጠኝ ማን ነው?",
+    "textEn": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
+    "category": "psalm"
+  },
+  {
+    "id": "psalm-30-7",
+    "refAm": "መዝሙር 30:7",
+    "refEn": "Psalm 30:7",
+    "textAm": "መከራዬን አይታህልና ፤ ነፍሴንም ከጥፋት አድንታልና በምሕረትህ ደስ ይለኛል ሐዘትም አደርጋለሁ።",
+    "textEn": "O Lord my God, I cried to you for help, and you have healed me. You brought up my soul from Sheol.",
+    "category": "psalm"
+  },
+  {
+    "id": "psalm-41-5",
+    "refAm": "መዝሙር 41:5",
+    "refEn": "Psalm 41:5",
+    "textAm": "ነፍሴ ሆይ ፥ ለምን ታዝኛለሽ? ለምንስ ታውኪኛለሽ? የፊቴን መድኃኒት አምላኬን አመሰግነው ዘንድ በእግዚአብሔር ታመኚ።",
+    "textEn": "Why, my soul, are you downcast? Why so disturbed within me? Put your hope in God, for I will yet praise him, my Savior and my God.",
+    "category": "psalm"
+  },
+  {
+    "id": "psalm-90-1",
+    "refAm": "መዝሙር 90:1",
+    "refEn": "Psalm 90:1",
+    "textAm": "በልዑል መጠጊያ የሚኖር ሁሉን በሚችል አምላክ ጥላ ውስጥ ያድራል።",
+    "textEn": "Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty.",
+    "category": "psalm"
+  },
+  {
+    "id": "psalm-94-6",
+    "refAm": "መዝሙር 94:6",
+    "refEn": "Psalm 94:6",
+    "textAm": "እርሱ አምላካችን ነውና ፤ እኛ የማሰማርያው ሕዝብ የእጁም በጎች ነንና።",
+    "textEn": "Come, let us bow down in worship, let us kneel before the Lord our Maker; for he is our God and we are the people of his pasture.",
+    "category": "psalm"
+  },
+  {
     "id": "psalm-91-1",
     "refAm": "መዝሙር 91:1",
     "refEn": "Psalm 91:1",
@@ -24,12 +80,28 @@
     "category": "psalm"
   },
   {
-    "id": "psalm-27-1",
-    "refAm": "መዝሙር 27:1",
-    "refEn": "Psalm 27:1",
-    "textAm": "እግዚአብሔር ብርሃኔና መድኃኔ ነው፤ የምፈራው ማንን ነው? እግዚአብሔር የሕይወቴ መጠገኛ ነው፤ የምደነግጠው ማንን ነው?",
-    "textEn": "The Lord is my light and my salvation—whom shall I fear? The Lord is the stronghold of my life—of whom shall I be afraid?",
-    "category": "psalm"
+    "id": "psalm-34-7",
+    "refAm": "መዝሙር 34:7",
+    "refEn": "Psalm 34:7",
+    "textAm": "የእግዚአብሔር መልአክ እግዚአብሔርን በሚፈሩት ዙሪያ ይሰፍራል፥ ያድናቸውማል።",
+    "textEn": "The angel of the Lord encamps around those who fear him, and he delivers them.",
+    "category": "gabriel"
+  },
+  {
+    "id": "john-3-14-16",
+    "refAm": "ዮሐንስ ወንጌል 3:14-16",
+    "refEn": "John 3:14-16",
+    "textAm": "ሙሴም በምድረ በዳ እባቡን እንደ ከፋፋ ሁሉ የሰው ልጅም እንዲሁ ከፍ ይላል፤ የሚያምን ሁሉ በእርሱ የዘላለም ሕይወት እንዲኖረው እንጂ እንዳይጠፋ እግዚአብሔር አንድያ ልጁን እስኪሰጥ ድረስ ዓለሙን እንዲሁ ወደደ።",
+    "textEn": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, that everyone who believes may have eternal life in him. For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
+    "category": "gabriel"
+  },
+  {
+    "id": "2-tim-3-14",
+    "refAm": "2ኛ ጢሞቴዎስ 3:14",
+    "refEn": "2 Timothy 3:14",
+    "textAm": "አንተ ግን የተማርኸውንና የታመንኸውን ነገር ይዘህ ቁም፤ ከማን እንደ ተማርኸው ታውቃለህና።",
+    "textEn": "But as for you, continue in what you have learned and have become convinced of, because you know those from whom you learned it.",
+    "category": "gabriel"
   },
   {
     "id": "luke-1-11-13",
@@ -53,14 +125,6 @@
     "refEn": "Daniel 9:21-22",
     "textAm": "እኔም ገና በጸሎቴ ሳለሁ በቀድሞው ራእይ ያየሁት ሰው ገብርኤል በፍጥነት በረረና በምሽቱ ጸሎት ሰዓት ወደ እኔ ቀረበ። አስተዋወቀኝም፥ እንዲህም አለኝ፦ ዳንኤል ሆይ፥ አሁን ልብህን እንድታስተውል ወጣሁ።",
     "textEn": "While I was still in prayer, Gabriel, the man I had seen in the earlier vision, came to me in swift flight about the time of the evening sacrifice. He instructed me and said to me, 'Daniel, I have now come to give you insight and understanding.'",
-    "category": "gabriel"
-  },
-  {
-    "id": "psalm-34-7",
-    "refAm": "መዝሙር 34:7",
-    "refEn": "Psalm 34:7",
-    "textAm": "የእግዚአብሔር መልአክ እግዚአብሔርን በሚፈሩት ዙሪያ ይሰፍራል፥ ያድናቸውማል።",
-    "textEn": "The angel of the Lord encamps around those who fear him, and he delivers them.",
     "category": "gabriel"
   }
 ]

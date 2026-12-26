@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "For Bruk — A Gift of St. Gabriel",
+    "tagline": "A gift of Archangel Gabriel"
+  },
+  "nav": {
+    "home": "Home",
+    "scripture": "Scripture",
+    "mezmur": "Mezmur",
+    "calendar": "Church Calendar",
+    "gallery": "Gallery",
+    "sermons": "Sermons",
+    "fromJo": "From Jo",
+    "aboutGabriel": "About Gabriel"
+  },
+  "common": {
+    "language": "Language",
+    "loading": "Loading...",
+    "offline": "Offline"
+  }
+}

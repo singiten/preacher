@@ -1,0 +1,72 @@
+[
+  {
+    "id": "g1",
+    "titleAm": "ብሩክ",
+    "titleEn": "Bruk",
+    "category": "bruk",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294168/bruk_1_drtvi0.jpg"
+  },
+  {
+    "id": "g2",
+    "titleAm": "ብሩክ",
+    "titleEn": "Bruk",
+    "category": "bruk",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294169/bruk_2_zr9une.jpg"
+  },
+  {
+    "id": "g3",
+    "titleAm": "ብሩክ",
+    "titleEn": "Bruk",
+    "category": "bruk",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294169/bruk_3_q5oxm2.jpg"
+  },
+  {
+    "id": "g4",
+    "titleAm": "የቅዱስ ገብርኤል ቤተክርስቲያን",
+    "titleEn": "St. Gabriel Church",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294228/719590846689405820_xzf1iw.jpg"
+  },
+  {
+    "id": "g5",
+    "titleAm": "የቅዱስ ገብርኤል ቤተክርስቲያን",
+    "titleEn": "St. Gabriel Church",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294226/Saint_Gabriel_Church_Kulubi_jtdoar.jpg"
+  },
+  {
+    "id": "g6",
+    "titleAm": "የቅዱስ ገብርኤል ቤተክርስቲያን",
+    "titleEn": "St. Gabriel Church",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294227/Orthodox_church_%EF%B8%8F_Gabriel_nuyhks.jpg"
+  },
+  {
+    "id": "g7",
+    "titleAm": "የገብርኤል ሥዕል",
+    "titleEn": "Icon of St. Gabriel",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294233/1139129299547016398_u8ysfn.jpg"
+  },
+   {
+    "id": "g8",
+    "titleAm": "የገብርኤል ሥዕል",
+    "titleEn": "Icon of St. Gabriel",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294234/602286150217727936_kqvyes.jpg"
+  },
+   {
+    "id": "g9",
+    "titleAm": "የገብርኤል ሥዕል",
+    "titleEn": "Icon of St. Gabriel",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294297/Archangel_St__Gabriel_%E1%88%AD_%E1%88%8A%E1%89%80_%E1%88%98%E1%88%8B%E1%8A%A5%E1%8A%AD%E1%89%B5_%E1%89%85%E1%8B%B1%E1%88%B5_%E1%8C%88%E1%89%A5%E1%88%AD%E1%8A%A4%E1%88%8D_m8azhk.jpg"
+  },
+   {
+    "id": "g10",
+    "titleAm": "የገብርኤል ሥዕል",
+    "titleEn": "Icon of St. Gabriel",
+    "category": "church",
+    "imageUrl": "https://res.cloudinary.com/dfvmoabzt/image/upload/v1798294277/saint_gebriel_hhxe7u.jpg"
+  }
+]

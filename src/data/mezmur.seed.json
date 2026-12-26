@@ -1,0 +1,205 @@
+[
+  {
+    "id": "lord-1",
+    "category": "lord",
+    "titleAm": "ጌታ በመናገር ስጦታ",
+    "titleEn": "Geta Bemenager Sotota",
+    "artistAm": "የጌታ መዝሙር",
+    "artistEn": "Mezmur for our Lord",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292519/geta_bemayneger_stota_qa8ktf.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "lord-2",
+    "category": "lord",
+    "titleAm": "ጌታ አልሉያ",
+    "titleEn": "Geta Haleluya",
+    "artistAm": "የጌታ መዝሙር",
+    "artistEn": "Mezmur for our Lord",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292525/geta_haleluya_honxss.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "lord-3",
+    "category": "lord",
+    "titleAm": "መድኃኒቴ የለም የሚሳነው",
+    "titleEn": "Medhaniyale Yelem Yemisanew",
+    "artistAm": "የጌታ መዝሙር",
+    "artistEn": "Mezmur for our Lord",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292529/geta_medianiyale_yelem_yemisanew_o0dobk.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "lord-4",
+    "category": "lord",
+    "titleAm": "የተበበ ሰው መጡ",
+    "titleEn": "YeteBeb Sewoch Metu",
+    "artistAm": "የጌታ መዝሙር",
+    "artistEn": "Mezmur for our Lord",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292547/geta_yetibeb_sewoch_metu_fsrexc.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "lord-5",
+    "category": "lord",
+    "titleAm": "የተሻለ ነገር",
+    "titleEn": "Yeteshale Neger",
+    "artistAm": "የጌታ መዝሙር",
+    "artistEn": "Mezmur for our Lord",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292537/geta_yeteshale_neger_bwbs4c.mp3",
+    "youtubeId": ""
+  },
+
+  {
+    "id": "mary-1",
+    "category": "mary",
+    "titleAm": "ማርያም ሚልክተ ነሽ",
+    "titleEn": "Maryam Milkite Nesh",
+    "artistAm": "የእመቤታችን መዝሙር",
+    "artistEn": "Mezmur for St. Mary",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292549/maryam_milikte_nesh_l78bsw.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "mary-2",
+    "category": "mary",
+    "titleAm": "ማርያም አየዋት በዓይኔ አሻግሬ",
+    "titleEn": "Maryam Ayewat Be Ayne Ashagre",
+    "artistAm": "የእመቤታችን መዝሙር",
+    "artistEn": "Mezmur for St. Mary",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292548/maryam_ayewat_be_ayne_ashagre_wbomjj.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "mary-3",
+    "category": "mary",
+    "titleAm": "ማርያም ቻሪቱ አማላጅቱ ሆይ",
+    "titleEn": "Maryam Charitu Amalajitu Hoy",
+    "artistAm": "የእመቤታችን መዝሙር",
+    "artistEn": "Mezmur for St. Mary",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292556/maryam_charitu_amalajitu_hoy_gob02r.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "mary-4",
+    "category": "mary",
+    "titleAm": "ማርያም የውዲስዋ",
+    "titleEn": "Maryam Ywediswa",
+    "artistAm": "የእመቤታችን መዝሙር",
+    "artistEn": "Mezmur for St. Mary",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292549/maryam_ywediswa_euaaim.mp3",
+    "youtubeId": ""
+  },
+
+  {
+    "id": "gebriel-1",
+    "category": "gebriel",
+    "titleAm": "ገብርኤል ኃያል ነህ አንተ ኃያል",
+    "titleEn": "Gebriel Hayal Neh Ante Hayal",
+    "artistAm": "የቅዱስ ገብርኤል መዝሙር",
+    "artistEn": "Mezmur for St. Gabriel",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292488/gebriel_hayal_neh_ante_hayal_bjy478.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "gebriel-2",
+    "category": "gebriel",
+    "titleAm": "ለገብርኤል የነገርኩት",
+    "titleEn": "Le Gebriel Yenegerikut",
+    "artistAm": "የቅዱስ ገብርኤል መዝሙር",
+    "artistEn": "Mezmur for St. Gabriel",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292496/gebriel_le_gebriel_yenegerikut_uhalb8.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "gebriel-3",
+    "category": "gebriel",
+    "titleAm": "አብሲራ ገብርኤል",
+    "titleEn": "Absira Gebriel",
+    "artistAm": "የቅዱስ ገብርኤል መዝሙር",
+    "artistEn": "Mezmur for St. Gabriel",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292512/gebriel_absira_gebriel_rxsi3t.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "gebriel-4",
+    "category": "gebriel",
+    "titleAm": "ገብርኤል ገብርኤል ስለው",
+    "titleEn": "Gebriel Gebriel Silew",
+    "artistAm": "የቅዱስ ገብርኤል መዝሙር",
+    "artistEn": "Mezmur for St. Gabriel",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292500/gebriel_gebriel_slew_tkbvwn.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "gebriel-5",
+    "category": "gebriel",
+    "titleAm": "ከምንደው እሳት",
+    "titleEn": "Keminedew Esat",
+    "artistAm": "የቅዱስ ገብርኤል መዝሙር",
+    "artistEn": "Mezmur for St. Gabriel",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292497/gebriel_keminedew_esat_r6lcr6.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "gebriel-6",
+    "category": "gebriel",
+    "titleAm": "ንቁም በበህላዌው",
+    "titleEn": "Niqum Bebehlawene",
+    "artistAm": "የቅዱስ ገብርኤል መዝሙር",
+    "artistEn": "Mezmur for St. Gabriel",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292511/gebriel_niqum_bebehlawene_nuiavk.mp3",
+    "youtubeId": ""
+  },
+
+  {
+    "id": "michael-1",
+    "category": "michael",
+    "titleAm": "ሚካኤል ይለይበኛል",
+    "titleEn": "Michael Yileybgnal",
+    "artistAm": "የቅዱስ ሚካኤል መዝሙር",
+    "artistEn": "Mezmur for St. Michael",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292586/michael_yileybgnal_j1z2bd.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "michael-2",
+    "category": "michael",
+    "titleAm": "ልጁ ነግኝ",
+    "titleEn": "Liju Negn",
+    "artistAm": "የቅዱስ ሚካኤል መዝሙር",
+    "artistEn": "Mezmur for St. Michael",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292585/michael_liju_negn_du5v1p.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "michael-3",
+    "category": "michael",
+    "titleAm": "ማር ሚካኤል",
+    "titleEn": "Mar Michael",
+    "artistAm": "የቅዱስ ሚካኤል መዝሙር",
+    "artistEn": "Mezmur for St. Michael",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292581/michael_mar_michael_m1mrmb.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "michael-4",
+    "category": "michael",
+    "titleAm": "ወዳጅ ነህ ለሁሉ",
+    "titleEn": "Wedaj Neh Lehulu",
+    "artistAm": "የቅዱስ ሚካኤል መዝሙር",
+    "artistEn": "Mezmur for St. Michael",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292574/michael_wedaj_neh_lehulu_neh7mj.mp3",
+    "youtubeId": ""
+  },
+  {
+    "id": "michael-5",
+    "category": "michael",
+    "titleAm": "ይላል አንደቤቴ",
+    "titleEn": "Yilal Andebete",
+    "artistAm": "የቅዱስ ሚካኤል መዝሙር",
+    "artistEn": "Mezmur for St. Michael",
+    "audioUrl": "https://res.cloudinary.com/dfvmoabzt/video/upload/v1798292571/michael_yilal_andebete_cuz7sk.mp3",
+    "youtubeId": ""
+  }
+]

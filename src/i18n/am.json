@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "ለብሩክ — የገብርኤል ስጦታ",
+    "tagline": "የአርካንግል ገብርኤል ስጦታ"
+  },
+  "nav": {
+    "home": "መነሻ",
+    "scripture": "ቅዱስ ቃል",
+    "mezmur": "መዝሙር",
+    "calendar": "የቤተክርስቲያን አቆጣጠር",
+    "gallery": "ፎቶዎች",
+    "sermons": "ስብከቶች",
+    "fromJo": "ከጆ",
+    "aboutGabriel": "ስለ ገብርኤል"
+  },
+  "common": {
+    "language": "ቋንቋ",
+    "loading": "በመጫን ላይ...",
+    "offline": "ከመስመር ውጭ"
+  }
+}
